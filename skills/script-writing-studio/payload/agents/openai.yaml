@@ -1,0 +1,4 @@
+interface:
+  display_name: "元演AI剧本创作工作室"
+  short_description: "从剧本开发到 AI 分镜、Seedance 提示词和后期配乐"
+  default_prompt: "使用 script-writing-studio，先识别我提供的材料、当前目标和最早缺失环节，只执行本次明确要求的阶段；单阶段任务不要自动跑完整流水线。完整流程仅为显式示例：只有当我明确要求从项目开发到后期声音完整推进时，才按 01→01b→02→01b→03→05→04→06→07 逐阶段执行并交接。"
